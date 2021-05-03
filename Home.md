@@ -13,7 +13,7 @@ Here you will find all commands, permissions, help on interfaces and the languag
 
   <tr>
     <td>/inventory &lt;Player&gt;</td>
-    <td>inv</td>
+    <td>inv, i</td>
     <td>Open inventory of players</td>
   </tr>
 
@@ -30,45 +30,67 @@ Here you will find all commands, permissions, help on interfaces and the languag
   <tr>
     <th>Name</th>
     <th>Description</th>
+    <th>Childrens</th>
   </tr>
 
   <tr>
-    <td>advancedspyinventory.inventory.use</td>
-    <td>Allows to open the inventory of other players with the /inventory command</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.location.view</td>
-    <td>Allows you to see the location of the targeted player via the interface of the /inventory command</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.location.teleport</td>
-    <td>Allows you to teleport to the targeted player via the interface of the /inventory command</td>
+    <td>advancedspyinventory.inventory</td>
+    <td>Allows you to execute the /inventory command</td>
+    <td />
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.modify</td>
-    <td>Allows to modify the players inventory</td>
+    <td>Allows you to modify player inventory</td>
+    <td>advancedspyinventory.inventory</td>
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.clear</td>
-    <td>Allows to clear the target player's inventory with the /inventory command</td>
+    <td>Allows you to clear player inventory</td>
+    <td>advancedspyinventory.inventory.modify</td>
   </tr>
   <tr>
-    <td>advancedspyinventory.enderchest.use</td>
-    <td>Allows you to open your own ender chest with the /enderchest command</td>
+    <td>advancedspyinventory.inventory.location</td>
+    <td>Allows you to see the player's location</td>
+    <td>advancedspyinventory.inventory</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.inventory.location.teleport</td>
+    <td>Allows you to teleport to player location</td>
+    <td>advancedspyinventory.inventory.location</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.enderchest</td>
+    <td>Allows you to execute the /enderchest command</td>
+    <td />
   </tr>
   <tr>
     <td>advancedspyinventory.enderchest.modify</td>
-    <td>Allows you to modify your ender chest with the /enderchest command</td>
+    <td>Allows you to modify your own ender chest</td>
+    <td>advancedspyinventory.enderchest</td>
+  </tr>
   <tr>
     <td>advancedspyinventory.enderchest.others</td>
-    <td>Allows to open the ender chest of other players with the /enderchest command</td>
+    <td>Allows you to open the ender chest of other players</td>
+    <td>advancedspyinventory.enderchest</td>
   </tr>
   <tr>
     <td>advancedspyinventory.enderchest.others.modify</td>
-    <td>Allows you to modify the ender chest of all players with the /enderchest command
+    <td>Allows you to modify the ender chest of other players</td>
+    <td>advancedspyinventory.enderchest.others</td>
   </tr>
   <tr>
     <td>advancedspyinventory.enderchest.clear</td>
-    <td>Allows to clear the target player's ender chest with the /enderchest command</td>
+    <td>Allows you to clear the ender chests</td>
+    <td>advancedspyinventory.enderchest.modify</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.entityinventory</td>
+    <td>Allows you to see the inventory of entities</td>
+    <td />
+  </tr>
+  <tr>
+    <td>advancedspyinventory.entityinventory.modify</td>
+    <td>Allows you to modify the inventory of entities</td>
+    <td>advancedspyinventory.entityinventory</td>
   </tr>
 </table>
