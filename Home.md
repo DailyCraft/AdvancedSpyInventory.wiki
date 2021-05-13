@@ -1,28 +1,6 @@
 Welcome to the AdvancedSpyInventory wiki !
 
-Here you will find all commands, permissions, help on interfaces and the language system.
-
-<table>
-  <caption>Commands</caption>
-
-  <tr>
-    <th>Name</th>
-    <th>Aliases</th>
-    <th>Description</th>
-  </tr>
-
-  <tr>
-    <td>/inventory &lt;Player&gt;</td>
-    <td>inv, i</td>
-    <td>Open inventory of players</td>
-  </tr>
-
-  <tr>
-    <td>/enderchest [Player]</td>
-    <td>ec, e</td>
-    <td>Open enderchest of players</td>
-  </tr>
-</table>
+Here you will find all [commands](Commands), permissions, help on interfaces and the language system.
 
 <table>
   <caption>Permissions</caption>
