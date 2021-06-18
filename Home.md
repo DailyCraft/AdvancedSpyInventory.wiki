@@ -1,4 +1,4 @@
-The wiki is not complete, it is under construction
+<b>The wiki is not complete, it is under construction</b>
 
 Welcome to the AdvancedSpyInventory wiki !
 
