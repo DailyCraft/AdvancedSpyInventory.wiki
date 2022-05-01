@@ -38,3 +38,5 @@ This command allows you to open ender chest of players
 Usage: `/advancedspyinventory help`
 <br>Alias: `asy`
 <br>Permission: `advancedspyinventory.config`
+
+Allows you to view, modify and update config values directly in-game.
