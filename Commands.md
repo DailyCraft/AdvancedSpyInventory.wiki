@@ -18,7 +18,7 @@ This command allows you to open the inventory of players and entities but if per
 <br>- entity health, coordinates, whether the entity is tamed (if it can).
 
 But you also have more information about some entities:
-<br>- The occupations and origins of **the villagers**.
+<br>- The profession and origins of **the villagers**.
 <br>- The color of **llamas**, **sheep** and **foxes**.
 <br>- Whether or not **iron golems** are created by players.
 <br>- **Panda** genes.
@@ -32,11 +32,3 @@ Usage: `/enderchest [Player]`
 <br>Permission: `advancedspyinventory.enderchest`
 
 This command allows you to open ender chest of players
-
-# advancedspyinventory
-
-Usage: `/advancedspyinventory help`
-<br>Alias: `asy`
-<br>Permission: `advancedspyinventory.config`
-
-Allows you to view, modify and update config values directly in-game.

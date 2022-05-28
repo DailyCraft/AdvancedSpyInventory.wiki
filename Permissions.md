@@ -1,5 +1,3 @@
-# Permissions
-
 This page contains all the permissions managed by the plugin, so you can assign them to players at will, and restrict their actions with these and a plugin that allows you to manage this.
 
 *The children of the permissions, are the permissions that will be given at the same time as the current permission, this makes it possible to reduce the amount of permissions that must be given.
@@ -24,6 +22,16 @@ This page contains all the permissions managed by the plugin, so you can assign 
     <td>advancedspyinventory.inventory.player.modify</td>
     <td>Allows you to modify player inventory</td>
     <td>advancedspyinventory.inventory.player.view</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.inventory.player.slot</td>
+    <td>Allows you to modify the player selected slot</td>
+    <td>advancedspyinventory.inventory.player.view</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.inventory.player.drop</td>
+    <td>Allows you to force the player to drop held item</td>
+    <td>advancedspyinventory.inventory.player.modify</td>
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.player.health</td>
@@ -129,16 +137,6 @@ This page contains all the permissions managed by the plugin, so you can assign 
     <td>advancedspyinventory.enderchest.others.modify</td>
     <td>Allows you to modify the ender chest of other players</td>
     <td>advancedspyinventory.enderchest.others</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.config</td>
-    <td>Allows you to access to /asy command and see config values</td>
-    <td />
-  </tr>
-  <tr>
-    <td>advancedspyinventory.config.modify</td>
-    <td>Allows you to modify values in config and to reload it</td>
-    <td>advancedspyinventory.config</td>
   </tr>
 </table>
 

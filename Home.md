@@ -1,4 +1,3 @@
-# AdvancedSpyInventory Wiki
 Welcome to the AdvancedSpyInventory wiki !
 
 This wiki is for version 2.0 of the plugin, for version 1.4 please refer to [this page](1.4-Wiki).
