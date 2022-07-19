@@ -145,8 +145,24 @@ This page contains all the permissions managed by the plugin, so you can assign 
 There are also two other permissions, but are "dynamic", they allow access to information according to the entities.
 <br>They are `advancedspyinventory.inventory.entity.information.<entity name>` and `advancedspyinventory.inventory.entity.information.<entity name>.modify` which have as children the first of these two permissions.
 
-For example, with the first permission, if you replaced `<entity name>` with `fox`, you will be able to see the color of the fox's fur, if you do the same but with the second permission, you will be able to see the color of its skin but also modify it by just clicking on the slot that indicates it.
-
-All entities including these two permissions can be found [here](Commands#inventory).
+For example, with the first permission, if you replaced `<entity name>` with `fox`, you will be able to see the color of the fox's fur, if you do the same but with the second permission, you will be able to see the color of its fur but also modify it by just clicking on the slot that indicates it.
 
 If you don't want to have differentiations between the different entities you can use the `advancedspyinventory.inventory.entity.information` and `advancedspyinventory.inventory.entity.information.modify` permissions.
+
+All concerned entities by these permissions are:
+- `allay` &rarr; Owner and is playing dead?
+- `axolotl` &rarr; Variant
+- `bat` &rarr; Is awake?
+- `cat` &rarr; Type and collar color
+- `fox` &rarr; Type
+- `goat` &rarr; Is Screaming? and has horns?
+- `iron_golem` &rarr; Is created by a player?
+- `llama` &rarr; Type
+- `mooshroom` &rarr; Variant
+- `panda` &rarr; Gene and hidden gene
+- `phantom` &rarr; Size
+- `rabbit` &rarr; Type
+- `slime` &rarr; Size
+- `snow_golem` &rarr; Has a pumpkin on his head?
+- `villager` &rarr; Type and profession
+- `wolf` &rarr; Collar color
