@@ -55,8 +55,13 @@ This page contains all the permissions managed by the plugin, so you can assign 
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.player.teleport</td>
-    <td>Allows you to teleport to player location</td>
+    <td>Allows you to teleport to the player</td>
     <td>advancedspyinventory.inventory.player.location</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.inventory.player.teleport.others</td>
+    <td>Allows you to teleport the player to you</td>
+    <td>advancedspyinventory.inventory.player.teleport</td>
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.player.xp</td>
@@ -110,8 +115,13 @@ This page contains all the permissions managed by the plugin, so you can assign 
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.entity.teleport</td>
-    <td>Allows you to teleport the entity location</td>
+    <td>Allows you to teleport the entity</td>
     <td>advancedspyinventory.inventory.entity.location</td>
+  </tr>
+  <tr>
+    <td>advancedspyinventory.inventory.entity.teleport.others</td>
+    <td>Allows you to teleport the entity to you</td>
+    <td>advancedspyinventory.inventory.entity.teleport</td>
   </tr>
   <tr>
     <td>advancedspyinventory.inventory.entity.tamed</td>
