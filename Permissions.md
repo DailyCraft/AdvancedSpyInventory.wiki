@@ -163,7 +163,9 @@ All concerned entities by these permissions are:
 - `allay` &rarr; Owner and is playing dead?
 - `axolotl` &rarr; Variant
 - `bat` &rarr; Is awake?
+- `bee` &rarr; Beehive location, honey level and bees number. Has nectar? and Has its stinger?
 - `cat` &rarr; Type and collar color
+- `creeper` &rarr; Is charged?
 - `fox` &rarr; Type
 - `goat` &rarr; Is Screaming? and has horns?
 - `iron_golem` &rarr; Is created by a player?
@@ -171,8 +173,10 @@ All concerned entities by these permissions are:
 - `mooshroom` &rarr; Variant
 - `panda` &rarr; Gene and hidden gene
 - `phantom` &rarr; Size
+- `pig` &rarr; Has saddle?
 - `rabbit` &rarr; Type
 - `slime` &rarr; Size
-- `snow_golem` &rarr; Has a pumpkin on his head?
+- `snow_golem` &rarr; Wears a pumpkin?
+- `strider` &rarr; Has saddle?
 - `villager` &rarr; Type and profession
 - `wolf` &rarr; Collar color
