@@ -1,154 +1,37 @@
 This page contains all the permissions managed by the plugin, so you can assign them to players at will, and restrict their actions with these and a plugin that allows you to manage this.
 
 *The children of the permissions, are the permissions that will be given at the same time as the current permission, this makes it possible to reduce the amount of permissions that must be given.
-<table>
-  <tr>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Children*</th>
-  </tr>
 
-  <tr>
-    <td>advancedspyinventory.inventory</td>
-    <td>Allows you to access to the /inventory command</td>
-    <td />
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.view</td>
-    <td>Allows you to inspect the players inventory</td>
-    <td>advancedspyinventory.inventory</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.modify</td>
-    <td>Allows you to modify player inventory</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.slot</td>
-    <td>Allows you to modify the player selected slot</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.drop</td>
-    <td>Allows you to force the player to drop held item</td>
-    <td>advancedspyinventory.inventory.player.modify</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.health</td>
-    <td>Allows you to see the player health</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.health.modify</td>
-    <td>Allows you to modify the player health</td>
-    <td>advancedspyinventory.inventory.player.health</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.health.modify.max</td>
-    <td>Allows you to modify the player maximum health limit</td>
-    <td>advancedspyinventory.inventory.player.health.modify</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.location</td>
-    <td>Allows you to see the player's location</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.teleport</td>
-    <td>Allows you to teleport to the player</td>
-    <td>advancedspyinventory.inventory.player.location</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.teleport.others</td>
-    <td>Allows you to teleport the player to you</td>
-    <td>advancedspyinventory.inventory.player.teleport</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.xp</td>
-    <td>Allows you to see the player experience</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.xp.modify</td>
-    <td>Allows you to modify the player experience</td>
-    <td>advancedspyinventory.inventory.player.xp</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.food</td>
-    <td>Allows you to see the player's food level</td>
-    <td>advancedspyinventory.inventory.player.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.player.food.modify</td>
-    <td>Allows you to modify the player food level</td>
-    <td>advancedspyinventory.inventory.player.food</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.view</td>
-    <td>Allows you to inspect the entities inventory</td>
-    <td>advancedspyinventory.inventory</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.modify</td>
-    <td>Allows you to modify the entities inventory</td>
-    <td>advancedspyinventory.inventory.entity.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.health</td>
-    <td>Allows you to see the entity health</td>
-    <td>advancedspyinventory.inventory.entity.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.health.modify</td>
-    <td>Allows you to modify the entity health</td>
-    <td>advancedspyinventory.inventory.entity.health</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.health.modify.max</td>
-    <td>Allows you to modify the entity maximum health limit</td>
-    <td>advancedspyinventory.inventory.entity.health.modify</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.location</td>
-    <td>Allows you to see the entity's location</td>
-    <td>advancedspyinventory.inventory.entity.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.teleport</td>
-    <td>Allows you to teleport the entity</td>
-    <td>advancedspyinventory.inventory.entity.location</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.teleport.others</td>
-    <td>Allows you to teleport the entity to you</td>
-    <td>advancedspyinventory.inventory.entity.teleport</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.inventory.entity.tamed</td>
-    <td>Allows you to see if the entity is tamed</td>
-    <td>advancedspyinventory.inventory.entity.view</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.enderchest</td>
-    <td>Allows you to execute the /enderchest command and inspect his own inventory</td>
-    <td />
-  </tr>
-  <tr>
-    <td>advancedspyinventory.enderchest.modify</td>
-    <td>Allows you to modify your own ender chest</td>
-    <td>advancedspyinventory.enderchest</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.enderchest.others</td>
-    <td>Allows you to inspect the ender chest of other players</td>
-    <td>advancedspyinventory.enderchest</td>
-  </tr>
-  <tr>
-    <td>advancedspyinventory.enderchest.others.modify</td>
-    <td>Allows you to modify the ender chest of other players</td>
-    <td>advancedspyinventory.enderchest.others</td>
-  </tr>
-</table>
+| Name                                                    | Description                                            | Children*                                           |
+| ------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------- |
+| advancedspyinventory.inventory                          | Allows you to access to the /inventory command         |                                                     |
+| advancedspyinventory.inventory.player.view              | Allows you to inspect the players inventory            | advancedspyinventory.inventory                      |
+| advancedspyinventory.inventory.player.modify            | Allows you to modify player inventory                  | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.slot              | Allows you to modify the player selected slot          | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.drop              | Allows you to force the player to drop held item       | advancedspyinventory.inventory.player.modify        |
+| advancedspyinventory.inventory.player.health            | Allows you to see the player health                    | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.health.modify     | Allows you to modify the player health                 | advancedspyinventory.inventory.player.health        |
+| advancedspyinventory.inventory.player.health.modify.max | Allows you to modify the player maximum health limit   | advancedspyinventory.inventory.player.health.modify |
+| advancedspyinventory.inventory.player.location          | Allows you to see the player's location                | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.teleport          | Allows you to teleport to the player                   | advancedspyinventory.inventory.player.location      |
+| advancedspyinventory.inventory.player.teleport.others   | Allows you to teleport the player to you               | advancedspyinventory.inventory.player.teleport      |
+| advancedspyinventory.inventory.player.xp                | Allows you to see the player experience                | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.xp.modify         | Allows you to modify the player experience             | advancedspyinventory.inventory.player.xp            |
+| advancedspyinventory.inventory.player.food              | Allows you to see the player's food level              | advancedspyinventory.inventory.player.view          |
+| advancedspyinventory.inventory.player.food.modify       | Allows you to modify the player food level             | advancedspyinventory.inventory.player.food          |
+| advancedspyinventory.inventory.entity.view              | Allows you to inspect the entities inventory           | advancedspyinventory.inventory                      |
+| advancedspyinventory.inventory.entity.modify            | Allows you to modify the entities inventory            | advancedspyinventory.inventory.entity.view          |
+| advancedspyinventory.inventory.entity.health            | Allows you to see the entity health                    | advancedspyinventory.inventory.entity.view          |
+| advancedspyinventory.inventory.entity.health.modify     | Allows you to modify the entity health                 | advancedspyinventory.inventory.entity.health        |
+| advancedspyinventory.inventory.entity.health.modify.max | Allows you to modify the entity maximum health limit   | advancedspyinventory.inventory.entity.health.modify |
+| advancedspyinventory.inventory.entity.location          | Allows you to see the entity's location                | advancedspyinventory.inventory.entity.view          |
+| advancedspyinventory.inventory.entity.teleport          | Allows you to teleport the entity                      | advancedspyinventory.inventory.entity.location      |
+| advancedspyinventory.inventory.entity.teleport.others   | Allows you to teleport the entity to you               | advancedspyinventory.inventory.entity.teleport      |
+| advancedspyinventory.inventory.entity.tamed             | Allows you to see if the entity is tamed               | advancedspyinventory.inventory.entity.view          |
+| advancedspyinventory.enderchest                         | Allows you to execute the /enderchest command and inspect his own inventory |                                |
+| advancedspyinventory.enderchest.modify                  | Allows you to modify your own ender chest              | advancedspyinventory.enderchest                     |
+| advancedspyinventory.enderchest.others                  | Allows you to inspect the ender chest of other players | advancedspyinventory.enderchest                     |
+| advancedspyinventory.enderchest.others.modify           | Allows you to modify the ender chest of other players  | advancedspyinventory.enderchest.others              |
 
 ### Entity information permission
 
