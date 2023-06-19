@@ -9,7 +9,7 @@ Arguments marked with `<>` are mandatory unlike those marked with `[]` which are
 # inventory
 
 Usage: `/inventory <Player|Entity>`
-<br>Alias: `inv`
+<br>Alias: `inv`, `invsee`
 <br>Permission: `advancedspyinventory.inventory`
 
 This command allows you to open the inventory of players and entities but if permission is given, it also allows you to modify them. It would also allow, again if permissions are given, to edit and view:
