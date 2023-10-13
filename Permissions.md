@@ -35,8 +35,8 @@ This page contains all the permissions managed by the plugin, so you can assign 
 
 ### Entity information permission
 
-There are also two other permissions, but are "dynamic", they allow access to information according to the entities.
-<br>They are `advancedspyinventory.inventory.entity.information.<entity name>` and `advancedspyinventory.inventory.entity.information.<entity name>.modify` which have as children the first of these two permissions.
+There are also two other permissions, but are "dynamic", they allow access to information according to the entities.\
+They are `advancedspyinventory.inventory.entity.information.<entity name>` and `advancedspyinventory.inventory.entity.information.<entity name>.modify` which have as children the first of these two permissions.
 
 For example, with the first permission, if you replaced `<entity name>` with `fox`, you will be able to see the color of the fox's fur, if you do the same but with the second permission, you will be able to see the color of its fur but also modify it by just clicking on the slot that indicates it.
 
