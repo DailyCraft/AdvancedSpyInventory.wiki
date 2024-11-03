@@ -1,9 +1,9 @@
 In this help, you will find everything you need to use the translation system offered by this plugin.
 This innovative translation system allows messages displayed in-game to match the language in which the player is playing.
 
-The languages currently supported by the plugin are [English](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.4/main/src/main/resources/lang/en_us.json) and [French](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.4/main/src/main/resources/lang/fr_fr.json).
+The languages currently supported by the plugin are [English](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.7/main/src/main/resources/lang/en_us.json) and [French](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.7/main/src/main/resources/lang/fr_fr.json).
 
-If you want to add another language for your server, it's possible! You just need to create a file with the name of the in-game locale code (found [here](https://minecraft.fandom.com/wiki/Language#Languages)) of the desired language. The file extension must be `.json` otherwise it will not be detected by the plugin. You can now copy the entire content of [this file (the one allowing the translation into English)](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.4/main/src/main/resources/lang/en_us.json) and put it in yours, all you have to do is translate.
+If you want to add another language for your server, it's possible! You just need to create a file with the name of the in-game locale code (found [here](https://minecraft.fandom.com/wiki/Language#Languages)) of the desired language. The file extension must be `.json` otherwise it will not be detected by the plugin. You can now copy the entire content of [this file (the one allowing the translation into English)](https://github.com/DailyCraft/AdvancedSpyInventory/blob/2.4.7/main/src/main/resources/lang/en_us.json) and put it in yours, all you have to do is translate.
 
 When translating, please translate only when the text is after `:`, what is in front is a key allowing the plugin to be identified, so it is imperative not to translate them.
 

@@ -58,6 +58,7 @@ All concerned entities by these permissions are:
 - `phantom` &rarr; Size
 - `pig` &rarr; Has saddle?
 - `rabbit` &rarr; Type
+- `salmon` &rarr; Type
 - `slime` &rarr; Size
 - `snow_golem` &rarr; Wears a pumpkin?
 - `strider` &rarr; Has saddle?
